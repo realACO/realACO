@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 108" width="212" height="108" fill="none">
+  <defs>
+    <radialGradient id="lcGlow" cx="15%" cy="15%" r="80%">
+      <stop offset="0%" stop-color="#FFA116" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFA116" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .dot { animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+  <rect x="1" y="1" width="210" height="106" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="210" height="106" rx="14" fill="url(#lcGlow)"/>
+  <circle class="dot" cx="188" cy="24" r="3.5" fill="#FFA116"/>
+  <path d="M26 20 L19 27 L26 34 M31 24 L36 27 L31 30" stroke="#FFA116" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="31" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">LeetCode</text>
+  <text x="20" y="64" class="mono" font-size="13" fill="#FFA116">@A_C_O</text>
+  <text x="20" y="88" class="mono" font-size="11" fill="#64748B">Open profile  ↗</text>
+</svg>

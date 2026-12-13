@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 314" width="100%" fill="none">
+  <defs>
+    <radialGradient id="glowCyan" cx="0%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="0%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    .d1 { transform-box: fill-box; transform-origin: center; animation: dotPulse 3s ease-in-out 0s infinite; }
+    .d2 { transform-box: fill-box; transform-origin: center; animation: dotPulse 3s ease-in-out 0.75s infinite; }
+    .d3 { transform-box: fill-box; transform-origin: center; animation: dotPulse 3s ease-in-out 1.5s infinite; }
+    .d4 { transform-box: fill-box; transform-origin: center; animation: dotPulse 3s ease-in-out 2.25s infinite; }
+  </style>
+
+  <!-- CARD 1: LANGUAGES (0, 0) -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="url(#glowCyan)"/>
+    <circle class="d1" cx="28" cy="29" r="4" fill="#22D3EE"/>
+    <text x="42" y="33" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">LANGUAGES</text>
+
+    <!-- Row 1: 24..418 (394px) -->
+    <g transform="translate(24, 52)">
+      <rect width="68" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="34" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">C++</text>
+
+      <rect x="76" width="86" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="119" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Python</text>
+
+      <rect x="170" width="108" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="224" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">TypeScript</text>
+
+      <rect x="286" width="108" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="340" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">JavaScript</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(24, 94)">
+      <rect width="74" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="37" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Java</text>
+
+      <rect x="82" width="58" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="111" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">C</text>
+
+      <rect x="148" width="72" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="184" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">SQL</text>
+    </g>
+  </g>
+
+  <!-- CARD 2: FULL-STACK WEB (458, 0) -->
+  <g transform="translate(458, 0)">
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="url(#glowIndigo)"/>
+    <circle class="d2" cx="28" cy="29" r="4" fill="#818CF8"/>
+    <text x="42" y="33" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">FULL-STACK WEB</text>
+
+    <g transform="translate(24, 52)">
+      <rect width="76" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="38" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">React</text>
+
+      <rect x="84" width="86" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="127" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Node.js</text>
+
+      <rect x="178" width="100" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="228" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Express.js</text>
+
+      <rect x="286" width="108" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="340" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Tailwind CSS</text>
+    </g>
+
+    <g transform="translate(24, 94)">
+      <rect width="96" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="48" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">REST APIs</text>
+
+      <rect x="104" width="80" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="144" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">HTML5</text>
+
+      <rect x="192" width="72" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="228" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">CSS3</text>
+
+      <rect x="272" width="122" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="333" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Clerk · Stream</text>
+    </g>
+  </g>
+
+  <!-- CARD 3: AI / ML & AGENTIC (0, 165) -->
+  <g transform="translate(0, 165)">
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="url(#glowPink)"/>
+    <circle class="d3" cx="28" cy="29" r="4" fill="#F472B6"/>
+    <text x="42" y="33" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">AI / ML &amp; AGENTIC SYSTEMS</text>
+
+    <g transform="translate(24, 52)">
+      <rect width="102" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="51" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">LangGraph</text>
+
+      <rect x="110" width="102" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="161" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">LangChain</text>
+
+      <rect x="220" width="84" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="262" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">RAG</text>
+
+      <rect x="312" width="82" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="353" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">FAISS</text>
+    </g>
+
+    <g transform="translate(24, 94)">
+      <rect width="92" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="46" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Pinecone</text>
+
+      <rect x="100" width="116" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="158" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Hugging Face</text>
+
+      <rect x="224" width="68" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="258" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Groq</text>
+
+      <rect x="300" width="94" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="347" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">scikit-learn</text>
+    </g>
+  </g>
+
+  <!-- CARD 4: DATA, CLOUD & TOOLS (458, 165) -->
+  <g transform="translate(458, 165)">
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="1" width="440" height="147" rx="14" fill="url(#glowEmerald)"/>
+    <circle class="d4" cx="28" cy="29" r="4" fill="#34D399"/>
+    <text x="42" y="33" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">DATA, CLOUD &amp; DEVOPS</text>
+
+    <g transform="translate(24, 52)">
+      <rect width="96" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="48" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">MongoDB</text>
+
+      <rect x="104" width="80" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="144" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">MySQL</text>
+
+      <rect x="192" width="84" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="234" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Docker</text>
+
+      <rect x="284" width="110" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="339" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Git &amp; GitHub</text>
+    </g>
+
+    <g transform="translate(24, 94)">
+      <rect width="80" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="40" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Vercel</text>
+
+      <rect x="88" width="84" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="130" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Render</text>
+
+      <rect x="180" width="92" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="226" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Postman</text>
+
+      <rect x="280" width="114" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="337" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Streamlit</text>
+    </g>
+  </g>
+</svg>

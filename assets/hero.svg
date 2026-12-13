@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="55%" stop-color="#090E1C"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <radialGradient id="cyanOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="indigoOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gridMaskGrad" cx="55%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="gridMask">
+      <rect width="900" height="300" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="296" rx="18"/>
+    </clipPath>
+
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+    @keyframes borderBeam {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -2360; }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.85; }
+      75%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(12px, -10px); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-10px, 10px); }
+    }
+    @keyframes spinSlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.85; transform: scaleX(1); }
+      50% { opacity: 1; transform: scaleX(1.18); }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    .beam {
+      stroke-dasharray: 220 2140;
+      animation: borderBeam 7.5s linear infinite;
+    }
+    .ping-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ping 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .orb-1 { animation: floatSlow 9s ease-in-out infinite; }
+    .orb-2 { animation: floatReverse 11s ease-in-out infinite; }
+    .ring-outer {
+      transform-origin: 735px 150px;
+      animation: spinSlow 42s linear infinite;
+    }
+    .ring-inner {
+      transform-origin: 735px 150px;
+      animation: spinReverse 28s linear infinite;
+    }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .accent-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: barPulse 4s ease-in-out infinite;
+    }
+    .core-node { animation: nodePulse 3s ease-in-out infinite; }
+  </style>
+
+  <!-- Card Background & Clipped Layers -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#bgGrad)"/>
+
+    <!-- Ambient Orbs -->
+    <circle class="orb-1" cx="730" cy="110" r="210" fill="url(#cyanOrb)"/>
+    <circle class="orb-2" cx="170" cy="250" r="220" fill="url(#indigoOrb)"/>
+
+    <!-- Subtle Architectural Grid -->
+    <g mask="url(#gridMask)" stroke="#1E293B" stroke-width="0.7" opacity="0.45">
+      <line x1="90" y1="0" x2="90" y2="300"/>
+      <line x1="180" y1="0" x2="180" y2="300"/>
+      <line x1="270" y1="0" x2="270" y2="300"/>
+      <line x1="360" y1="0" x2="360" y2="300"/>
+      <line x1="450" y1="0" x2="450" y2="300"/>
+      <line x1="540" y1="0" x2="540" y2="300"/>
+      <line x1="630" y1="0" x2="630" y2="300"/>
+      <line x1="720" y1="0" x2="720" y2="300"/>
+      <line x1="810" y1="0" x2="810" y2="300"/>
+      <line x1="0" y1="60" x2="900" y2="60"/>
+      <line x1="0" y1="120" x2="900" y2="120"/>
+      <line x1="0" y1="180" x2="900" y2="180"/>
+      <line x1="0" y1="240" x2="900" y2="240"/>
+    </g>
+  </g>
+
+  <!-- Card Borders -->
+  <rect x="2" y="2" width="896" height="296" rx="18" stroke="#1E293B" stroke-width="1.2"/>
+  <rect class="beam" x="2" y="2" width="896" height="296" rx="18" stroke="url(#beamGrad)" stroke-width="2"/>
+
+  <!-- Left Content -->
+  <!-- Status Badge -->
+  <g>
+    <rect x="48" y="42" width="236" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle class="ping-ring" cx="65" cy="55" r="4" fill="#22D3EE"/>
+    <circle cx="65" cy="55" r="3.5" fill="#22D3EE"/>
+    <text x="79" y="59" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#CBD5E1">OPEN TO SDE &amp; AI ROLES</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="48" y="122" class="sans" font-size="36" font-weight="700" letter-spacing="-0.6" fill="url(#titleGrad)">Ashish Chacko Oomman</text>
+
+  <!-- Animated Accent Rule -->
+  <rect class="accent-bar" x="48" y="140" width="76" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <!-- Subtitle & Education -->
+  <text x="48" y="178" class="sans" font-size="16" font-weight="500" fill="#E2E8F0">Full-Stack Engineer (MERN)  ·  GenAI &amp; Agentic AI</text>
+  <text x="48" y="206" class="mono" font-size="13" fill="#94A3B8">B.Tech CSE '27 @ G.L. Bajaj  ·  C++ / Python / TypeScript</text>
+
+  <!-- Terminal Status Line -->
+  <g>
+    <rect x="48" y="232" width="445" height="30" rx="8" fill="#0B1120" stroke="#172033" stroke-width="1"/>
+    <text x="62" y="251" class="mono" font-size="12" fill="#22D3EE">❯</text>
+    <text x="78" y="251" class="mono" font-size="12" fill="#94A3B8">building scalable web systems &amp; autonomous AI agents</text>
+    <rect class="cursor" x="462" y="240" width="7" height="14" rx="1" fill="#22D3EE"/>
+  </g>
+
+  <!-- Right Side: Animated Graph / Neural Constellation -->
+  <g>
+    <!-- Orbital Rings -->
+    <circle class="ring-outer" cx="735" cy="150" r="102" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle class="ring-inner" cx="735" cy="150" r="64" stroke="#0E7490" stroke-width="1" stroke-dasharray="14 10" opacity="0.55"/>
+
+    <!-- Graph Edges -->
+    <g stroke="#1E293B" stroke-width="1.3">
+      <line x1="735" y1="150" x2="735" y2="62"/>
+      <line x1="735" y1="150" x2="812" y2="106"/>
+      <line x1="735" y1="150" x2="812" y2="194"/>
+      <line x1="735" y1="150" x2="735" y2="238"/>
+      <line x1="735" y1="150" x2="658" y2="194"/>
+      <line x1="735" y1="150" x2="658" y2="106"/>
+      <!-- Outer Hexagon -->
+      <line x1="735" y1="62" x2="812" y2="106" stroke="#0E7490" stroke-opacity="0.55"/>
+      <line x1="812" y1="106" x2="812" y2="194" stroke="#0E7490" stroke-opacity="0.55"/>
+      <line x1="812" y1="194" x2="735" y2="238" stroke="#0E7490" stroke-opacity="0.55"/>
+      <line x1="735" y1="238" x2="658" y2="194" stroke="#0E7490" stroke-opacity="0.55"/>
+      <line x1="658" y1="194" x2="658" y2="106" stroke="#0E7490" stroke-opacity="0.55"/>
+      <line x1="658" y1="106" x2="735" y2="62" stroke="#0E7490" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Animated Signal Pulses along Graph Paths -->
+    <circle r="2.8" fill="#22D3EE" filter="url(#glowSoft)">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M735,62 L812,106 L812,194 L735,238 L658,194 L658,106 Z"/>
+    </circle>
+    <circle r="2.5" fill="#818CF8" filter="url(#glowSoft)">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M658,106 L735,150 L812,194 L735,150 L735,62 Z"/>
+    </circle>
+    <circle r="2.2" fill="#34D399" filter="url(#glowSoft)">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M812,106 L735,150 L658,194 L735,238 L735,150 Z"/>
+    </circle>
+
+    <!-- Outer Nodes -->
+    <g>
+      <circle cx="735" cy="62" r="7" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
+      <circle cx="735" cy="62" r="2.5" fill="#22D3EE"/>
+
+      <circle cx="812" cy="106" r="7" fill="#0B1120" stroke="#818CF8" stroke-width="1.6"/>
+      <circle cx="812" cy="106" r="2.5" fill="#818CF8"/>
+
+      <circle cx="812" cy="194" r="7" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
+      <circle cx="812" cy="194" r="2.5" fill="#22D3EE"/>
+
+      <circle cx="735" cy="238" r="7" fill="#0B1120" stroke="#34D399" stroke-width="1.6"/>
+      <circle cx="735" cy="238" r="2.5" fill="#34D399"/>
+
+      <circle cx="658" cy="194" r="7" fill="#0B1120" stroke="#818CF8" stroke-width="1.6"/>
+      <circle cx="658" cy="194" r="2.5" fill="#818CF8"/>
+
+      <circle cx="658" cy="106" r="7" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
+      <circle cx="658" cy="106" r="2.5" fill="#22D3EE"/>
+    </g>
+
+    <!-- Central Core Node -->
+    <g class="core-node" filter="url(#glowSoft)">
+      <circle cx="735" cy="150" r="18" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="2"/>
+      <circle cx="735" cy="150" r="8" fill="url(#accentGrad)" opacity="0.25"/>
+      <text x="735" y="154" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">ACO</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="100%" fill="none">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="900" y2="284" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="100%" stop-color="#0A101F"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+    @keyframes lineReveal {
+      0% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .l1 { opacity: 0; animation: lineReveal 0.35s ease-out 0.15s forwards; }
+    .l2 { opacity: 0; animation: lineReveal 0.35s ease-out 0.35s forwards; }
+    .l3 { opacity: 0; animation: lineReveal 0.35s ease-out 0.55s forwards; }
+    .l4 { opacity: 0; animation: lineReveal 0.35s ease-out 0.75s forwards; }
+    .l5 { opacity: 0; animation: lineReveal 0.35s ease-out 0.95s forwards; }
+    .l6 { opacity: 0; animation: lineReveal 0.35s ease-out 1.15s forwards; }
+    .l7 { opacity: 0; animation: lineReveal 0.35s ease-out 1.35s forwards; }
+    .l8 { opacity: 0; animation: lineReveal 0.35s ease-out 1.55s forwards; }
+    .l9 { opacity: 0; animation: lineReveal 0.35s ease-out 1.75s forwards; }
+    .cursor { animation: blink 1s step-end infinite; }
+  </style>
+
+  <!-- Window Shell -->
+  <rect x="2" y="2" width="896" height="280" rx="14" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Title Bar -->
+  <path d="M2 16 C2 8.268 8.268 2 16 2 L884 2 C891.732 2 898 8.268 898 16 L898 38 L2 38 Z" fill="#0D1424"/>
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="43" cy="20" r="5.5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="62" cy="20" r="5.5" fill="#10B981" opacity="0.85"/>
+
+  <!-- Tab Title -->
+  <text x="450" y="24" text-anchor="middle" class="mono" font-size="12" fill="#64748B">realACO@ashish  —  zsh  —  ~/profile</text>
+
+  <!-- Terminal Body -->
+  <g class="mono" font-size="13" xml:space="preserve">
+    <text class="l1" x="28" y="68"><tspan fill="#22D3EE">❯</tspan><tspan fill="#94A3B8"> cat </tspan><tspan fill="#F8FAFC">ashish.config.ts</tspan></text>
+    <text class="l2" x="28" y="98"><tspan fill="#818CF8">export const</tspan><tspan fill="#38BDF8"> developer</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#64748B">{</tspan></text>
+    <text class="l3" x="28" y="122"><tspan fill="#94A3B8">  name:       </tspan><tspan fill="#34D399">"Ashish Chacko Oomman"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text class="l4" x="28" y="146"><tspan fill="#94A3B8">  education:  </tspan><tspan fill="#34D399">"B.Tech CSE @ G.L. Bajaj (2023–2027)"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text class="l5" x="28" y="170"><tspan fill="#94A3B8">  coreStack:  </tspan><tspan fill="#64748B">[</tspan><tspan fill="#FBBF24">"C++"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FBBF24">"Python"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FBBF24">"TypeScript"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FBBF24">"MERN"</tspan><tspan fill="#64748B">],</tspan></text>
+    <text class="l6" x="28" y="194"><tspan fill="#94A3B8">  aiFocus:    </tspan><tspan fill="#64748B">[</tspan><tspan fill="#F472B6">"LangGraph"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#F472B6">"RAG Pipelines"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#F472B6">"Agentic Systems"</tspan><tspan fill="#64748B">],</tspan></text>
+    <text class="l7" x="28" y="218"><tspan fill="#94A3B8">  philosophy: </tspan><tspan fill="#34D399">"Pair algorithmic rigor with real-world product engineering"</tspan></text>
+    <text class="l8" x="28" y="242"><tspan fill="#64748B">};</tspan></text>
+    <g class="l9">
+      <text x="28" y="266"><tspan fill="#22D3EE">❯</tspan></text>
+      <rect class="cursor" x="45" y="253" width="8" height="15" rx="1.5" fill="#22D3EE"/>
+    </g>
+  </g>
+</svg>

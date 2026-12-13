@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="100%" fill="none">
+  <defs>
+    <linearGradient id="lineBase" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes sweep {
+      0% { transform: translateX(-200px); }
+      100% { transform: translateX(920px); }
+    }
+    .sweep-beam { animation: sweep 4.5s ease-in-out infinite; }
+  </style>
+
+  <line x1="20" y1="18" x2="880" y2="18" stroke="url(#lineBase)" stroke-width="1.2"/>
+  <rect class="sweep-beam" x="0" y="17" width="180" height="2" rx="1" fill="url(#pulseGrad)"/>
+
+  <text x="450" y="52" text-anchor="middle" class="mono" font-size="12" fill="#64748B">
+    Crafted by <tspan fill="#E2E8F0">Ashish Chacko Oomman</tspan> (<tspan fill="#38BDF8">@realACO</tspan>)  ·  Let's build something remarkable.
+  </text>
+</svg>
